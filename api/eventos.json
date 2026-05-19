@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "nome": "Workshop de React Avançado",
+    "categoria": "Workshop",
+    "data": "2026-04-15",
+    "horario": "14:00",
+    "local": "Centro de Convenções RJ",
+    "organizador": "Tech Academy Brasil",
+    "participantes": 45,
+    "status": "confirmado",
+    "atividadePrincipal": {
+      "nome": "Construção de aplicações com Context API"
+    }
+  },
+  {
+    "id": "2",
+    "nome": "Palestra: Futuro da Inteligência Artificial",
+    "categoria": "Palestra",
+    "data": "2026-05-10",
+    "horario": "19:30",
+    "local": "Auditório Central",
+    "organizador": "InovaTech",
+    "participantes": 120,
+    "status": "confirmado",
+    "atividadePrincipal": {
+      "nome": "Tendências em IA generativa"
+    }
+  },
+  {
+    "id": "3",
+    "nome": "Festival de Música Independente",
+    "categoria": "Show",
+    "data": "2026-06-05",
+    "horario": "18:00",
+    "local": "Parque das Artes",
+    "organizador": "Cultura Livre",
+    "participantes": 350,
+    "status": "em andamento",
+    "atividadePrincipal": {
+      "nome": "Apresentação da banda principal"
+    }
+  }
+]
